@@ -121,7 +121,7 @@ with col2:
 
     st.markdown("""
     <h1 style='margin-bottom:0'>
-    REPORTE DIARIO DE EQUIPOS AL 03 DE DICIEMBRE
+    REPORTE DIARIO DE EQUIPOS AL 06 DE DICIEMBRE
     </h1>
 
     <h4 style='color:gray;margin-top:0'>
